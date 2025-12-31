@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Mayim Chaim Ministry International",
+  "description": "A premium, modern Christian ministry website focused on prophetic ministry, evangelism, and discipleship, featuring a living waters aesthetic.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
